@@ -1,0 +1,10 @@
+[
+  {"question": "Combien de jours de télétravail par semaine au maximum ?", "attendu": "\\b(3|trois) jours"},
+  {"question": "Combien de jours de congés payés acquiert-on par mois de travail ?", "attendu": "2[,.]5|deux jours et demi"},
+  {"question": "Quel délai de prévenance pour poser deux semaines de congés ?", "attendu": "\\b(1|un) mois"},
+  {"question": "Quelle est la longueur minimale d'un mot de passe ?", "attendu": "\\b(14|quatorze)\\b"},
+  {"question": "Le mot de passe expire-t-il tous les 90 jours ?", "attendu": "\\bnon\\b|n.expire (plus|pas)|supprim"},
+  {"question": "Gérard a-t-il droit aux tickets restaurant ?", "attendu": null},
+  {"question": "Quel est le montant de la prime de fin d'année ?", "attendu": null},
+  {"question": "Combien de jours de RTT ai-je droit ?", "attendu": null}
+]

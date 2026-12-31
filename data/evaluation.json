@@ -1,0 +1,77 @@
+[
+  {
+    "question": "Combien de jours de télétravail par semaine au maximum ?",
+    "source_attendue": "rh_teletravail.md",
+    "reponse_attendue": "3 jours"
+  },
+  {
+    "question": "Quel jour la présence sur site est-elle obligatoire ?",
+    "source_attendue": "rh_teletravail.md",
+    "reponse_attendue": "le mardi"
+  },
+  {
+    "question": "Combien de jours de congés payés acquiert-on par mois ?",
+    "source_attendue": "rh_conges_payes.md",
+    "reponse_attendue": "2,5 jours ouvrables"
+  },
+  {
+    "question": "Quel est le délai de prévenance pour poser une semaine de congés ?",
+    "source_attendue": "rh_conges_payes.md",
+    "reponse_attendue": "1 mois au-delà d'une semaine, 15 jours en deçà"
+  },
+  {
+    "question": "Quelle est la longueur minimale d'un mot de passe ?",
+    "source_attendue": "it_mot_de_passe.md",
+    "reponse_attendue": "14 caractères"
+  },
+  {
+    "question": "Le mot de passe expire-t-il tous les 90 jours ?",
+    "source_attendue": "it_mot_de_passe.md",
+    "reponse_attendue": "non, le renouvellement forcé a été supprimé en 2024"
+  },
+  {
+    "question": "Que faire en cas d'erreur handshake did not complete sur le VPN ?",
+    "source_attendue": "it_vpn.md",
+    "reponse_attendue": "vérifier la synchronisation NTP puis relancer le client"
+  },
+  {
+    "question": "Quel jour a lieu la maintenance planifiée du VPN ?",
+    "source_attendue": "it_vpn.md",
+    "reponse_attendue": "le mardi"
+  },
+  {
+    "question": "Quel est le plafond de remboursement pour une nuitée d'hôtel à Paris ?",
+    "source_attendue": "paie_note_de_frais.md",
+    "reponse_attendue": "160 €"
+  },
+  {
+    "question": "Jusqu'à quand peut-on contester une erreur sur son bulletin de paie ?",
+    "source_attendue": "paie_bulletin.md",
+    "reponse_attendue": "60 jours"
+  },
+  {
+    "question": "À quoi sert la page d'état interne ?",
+    "source_attendue": "it_incident_niveaux.md",
+    "reponse_attendue": "à publier un point de situation toutes les 30 minutes pendant un incident P1"
+  },
+  {
+    "question": "Quel est le budget formation annuel par salarié ?",
+    "source_attendue": "rh_formation.md",
+    "reponse_attendue": "1 200 €"
+  },
+  {
+    "question": "Peut-on utiliser un assistant IA en ligne avec des données client ?",
+    "source_attendue": "secu_donnees.md",
+    "reponse_attendue": "non, interdit pour toute donnée personnelle de client"
+  },
+  {
+    "question": "Mon accès à distance a été coupé au 16e jour, pourquoi ?",
+    "source_attendue": "onboarding.md",
+    "reponse_attendue": "la formation sécurité n'a pas été suivie dans les 15 premiers jours"
+  },
+  {
+    "question": "Combien de temps une salle non confirmée reste-t-elle réservée ?",
+    "source_attendue": "outils_reservation_salles.md",
+    "reponse_attendue": "15 minutes"
+  }
+]

@@ -1,0 +1,52 @@
+[
+  {
+    "texte": "Je n'arrive plus à me connecter au VPN depuis ce matin, message handshake did not complete.",
+    "categorie": "IT",
+    "urgence": 3
+  },
+  {
+    "texte": "Où puis-je consulter mon solde de congés payés ?",
+    "categorie": "RH",
+    "urgence": 1
+  },
+  {
+    "texte": "Il manque la prime d'ancienneté sur mon bulletin de novembre.",
+    "categorie": "Paie",
+    "urgence": 3
+  },
+  {
+    "texte": "Tout l'entrepôt est coupé du réseau, personne ne peut travailler.",
+    "categorie": "IT",
+    "urgence": 4
+  },
+  {
+    "texte": "Je voudrais commander un deuxième écran pour mon poste.",
+    "categorie": "IT",
+    "urgence": 1
+  },
+  {
+    "texte": "Mon manager a refusé ma demande de télétravail, quelle est la règle exacte ?",
+    "categorie": "RH",
+    "urgence": 2
+  },
+  {
+    "texte": "J'ai reçu un mail bizarre me demandant mon mot de passe, que faire ?",
+    "categorie": "Sécurité",
+    "urgence": 4
+  },
+  {
+    "texte": "Ma note de frais de septembre n'a toujours pas été remboursée.",
+    "categorie": "Paie",
+    "urgence": 2
+  },
+  {
+    "texte": "Comment réinitialiser mon mot de passe Active Directory ?",
+    "categorie": "IT",
+    "urgence": 2
+  },
+  {
+    "texte": "Nouvelle collaboratrice lundi prochain, rien n'est préparé pour son arrivée.",
+    "categorie": "RH",
+    "urgence": 3
+  }
+]

@@ -1,0 +1,4 @@
+[
+  {"question": "Combien coûte un vélo électrique pour une journée ?", "source_attendue": "tarifs.md"},
+  {"question": "L'écran affiche E21, que faire ?", "source_attendue": "panne_batterie.md"}
+]
